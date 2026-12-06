@@ -12,18 +12,21 @@
 <a href="https://github.com/Master-Norna/yan/releases/latest"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/platform.svg" alt="Windows · macOS"></a>
 <a href="https://github.com/Master-Norna/yan/blob/main/docs/models.md"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/local.svg" alt="自选模型"></a>
 <a href="https://github.com/topics/javascript"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/tag-language.svg" alt="language: JavaScript"></a>
-<a href="https://github.com/topics/nodejs"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/tag-runtime.svg" alt="runtime: Node.js 22+"></a><br>
+<a href="https://github.com/topics/nodejs"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/tag-runtime.svg" alt="runtime: Node.js 22.2+"></a><br>
 <a href="https://github.com/topics/ai-agent"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/tag-agent.svg" alt="agent: AI Agent · Agentic"></a>
 <a href="https://github.com/topics/local-first"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/tag-architecture.svg" alt="architecture: Local-first"></a>
 <a href="https://github.com/topics/browser-automation"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/tag-browser.svg" alt="browser: Automation"></a>
 <a href="https://github.com/topics/chat-ui"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/tag-chat-ui.svg" alt="interface: Chat UI"></a><br>
 <a href="https://github.com/topics/mcp"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/tag-tools.svg" alt="tools: MCP · Skills"></a>
 <a href="https://github.com/topics/openai-compatible"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/tag-api.svg" alt="API: OpenAI-compatible"></a>
-<a href="https://github.com/topics/rsi"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/tag-research.svg" alt="research: RSI"></a>
+<a href="https://github.com/topics/rsi"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/tag-rsi.svg" alt="research: RSI"></a>
+<img src="https://raw.githubusercontent.com/Master-Norna/yan/readme-contributions/assets/readme/downloads.svg" alt="累计下载与 Clone 次数" height="22">
 
-[下载](https://github.com/Master-Norna/yan/releases/latest) · [文档](https://github.com/Master-Norna/yan/tree/main/docs) · [English](https://github.com/Master-Norna/yan/blob/main/README.en.md)
+[下载](https://github.com/Master-Norna/yan/releases/latest) · [文档](https://github.com/Master-Norna/yan/blob/main/docs/README.md) · [English](https://github.com/Master-Norna/yan/blob/main/README.en.md)
 
 </div>
+
+## <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/seal-yan.svg"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/seal-yan.gif" width="56" height="56" align="middle" alt=""></picture> 言
 
 言将对话、研究、开发与任务执行置于同一环境。模型由用户选择，任务在本地目录中持续推进，执行过程与交付成果可查。对谈中绑定目录，即可带着已有上下文进入执行。
 
@@ -52,7 +55,7 @@
 </tr>
 </table>
 
-## <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/seal-capabilities.svg"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/seal-capabilities.gif" width="56" height="56" align="middle" alt=""></picture> 产品能力
+## <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/seal-yan.svg"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/seal-yan.gif" width="56" height="56" align="middle" alt=""></picture> 产品能力
 
 | 对话与创作 | 检索与研究 |
 | --- | --- |
@@ -97,7 +100,7 @@
 
 **macOS（Apple 芯片）**：到 [Releases](https://github.com/Master-Norna/yan/releases/latest) 下载 `yan-<版本>-mac-arm64.zip`，解压后双击「言」文件夹里的 `start.command`。包里自带 Node；若首次打开被系统拦下，见[启动与运行](https://github.com/Master-Norna/yan/blob/main/docs/start.md#macos-便携包)。
 
-**从源码**：装好 Node.js 22 或更高版本，双击 `start.cmd`（macOS 用 `start.command`），或运行：
+**从源码**：装好 Node.js 22.2 或更高版本，双击 `start.cmd`（macOS 用 `start.command`），或运行：
 
 ```powershell
 npm start
@@ -107,7 +110,7 @@ npm start
 
 ## 文档
 
-界面里的用法在「设置 → 文档」；各处的细节与做法见 [docs](https://github.com/Master-Norna/yan/tree/main/docs)。
+界面里的用法在「设置 → 文档」；各处的细节与做法见 [docs](https://github.com/Master-Norna/yan/blob/main/docs/README.md)。
 
 ## 参与开发
 
@@ -115,11 +118,11 @@ npm start
 
 ## 许可与致谢
 
-本项目以 Apache-2.0 发布，全文见 [LICENSE](https://github.com/Master-Norna/yan/blob/main/LICENSE)。随项目本地分发的开源库：marked（MIT）、DOMPurify（Apache-2.0）、highlight.js（BSD-3-Clause）、KaTeX（MIT）、Mermaid（MIT）、Apache ECharts（Apache-2.0）、PDF.js（Apache-2.0），许可全文见 [vendor](https://github.com/Master-Norna/yan/tree/main/vendor)。
+本项目以 Apache-2.0 发布，全文见 `LICENSE`。随项目本地分发的开源库：marked（MIT）、DOMPurify（Apache-2.0）、highlight.js（BSD-3-Clause）、KaTeX（MIT）、Mermaid（MIT）、Apache ECharts（Apache-2.0）、PDF.js（Apache-2.0），许可全文见 `vendor/`。
 
 ## <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/seal-contributions.svg"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/seal-contributions.gif" width="56" height="56" align="middle" alt=""></picture> 开源贡献
 
-言在真实的开源协作中持续成长。以下为言参与的上游贡献。
+言在真实的开源协作中持续成长。以下为言参与的贡献。
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Master-Norna/yan/readme-contributions/assets/readme/contributions.svg" alt="开源贡献" width="100%">
