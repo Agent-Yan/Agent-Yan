@@ -1,129 +1,114 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Master-Norna/yan/main/web/icon.svg" alt="Yan" width="96" height="96">
+<img src="https://raw.githubusercontent.com/yan-systems/yan/main/web/icon.svg" alt="Yan" width="84" height="84">
 
 <h1>言 · Yan</h1>
 
-<strong>A personal agent for long-running collaboration.</strong>
+<strong>A personal agent for long-running collaboration</strong>
 
-<p>Plainness for bones, paper and ink for spirit.</p>
-
-<a href="https://github.com/Master-Norna/yan/blob/main/LICENSE"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/license.svg" alt="Apache-2.0"></a>
-<a href="https://github.com/Master-Norna/yan/releases/latest"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/platform.svg" alt="Windows · macOS"></a>
-<a href="https://github.com/Master-Norna/yan/blob/main/docs/en/models.md"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/local-en.svg" alt="Choose your models"></a>
-<a href="https://github.com/topics/javascript"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/tag-language.svg" alt="language: JavaScript"></a>
-<a href="https://github.com/topics/nodejs"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/tag-runtime.svg" alt="runtime: Node.js 22.2+"></a><br>
-<a href="https://github.com/topics/ai-agent"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/tag-agent.svg" alt="agent: AI Agent · Agentic"></a>
-<a href="https://github.com/topics/local-first"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/tag-architecture.svg" alt="architecture: Local-first"></a>
-<a href="https://github.com/topics/browser-automation"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/tag-browser.svg" alt="browser: Automation"></a>
-<a href="https://github.com/topics/chat-ui"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/tag-chat-ui.svg" alt="interface: Chat UI"></a><br>
-<a href="https://github.com/topics/mcp"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/tag-tools.svg" alt="tools: MCP · Skills"></a>
-<a href="https://github.com/topics/openai-compatible"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/tag-api.svg" alt="API: OpenAI-compatible"></a>
-<a href="https://github.com/topics/rsi"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/tag-rsi.svg" alt="research: RSI"></a>
-<img src="https://raw.githubusercontent.com/Master-Norna/yan/readme-contributions/assets/readme/downloads.svg" alt="Combined downloads and clones" height="22">
-
-[Download](https://github.com/Master-Norna/yan/releases/latest) · [Docs](https://github.com/Master-Norna/yan/blob/main/docs/en/README.md) · [中文](https://github.com/Master-Norna/yan/blob/main/README.md)
+[Download for Windows or macOS](https://github.com/yan-systems/yan/releases/latest) · [Docs](https://github.com/yan-systems/yan/blob/main/docs/en/README.md) · [中文](https://github.com/yan-systems/yan/blob/main/README.md)
 
 </div>
 
-## <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/seal-yan.svg"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/seal-yan.gif" width="56" height="56" align="middle" alt=""></picture> Yan
+Yan runs on a personal computer and brings conversations, a browser and local files into one workspace for research, data analysis, creative work and software development.
 
-Yan brings conversation, research, development and task execution into one local environment. Choose your own models, continue work in a local folder, and inspect the execution trail and deliverables. A conversation becomes an agent workspace as soon as you bind it to a folder.
+**Chat** requires no project setup. Yan can save documents and other work directly to **Files**. Assigning a working folder switches the conversation to **Agent** mode without losing the discussion. Yan can then edit project files, run commands and verify the results in place.
+
+**The project retains both progress and the evidence behind it.** A new conversation in the same folder can continue from the existing task graph. The graph shows which conclusions hold, which prerequisites have changed and which decisions are still pending.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/yan-home.png" alt="Yan interface" width="100%">
+  <img src="https://raw.githubusercontent.com/yan-systems/yan/main/assets/yan-home.png" alt="Yan home screen" width="100%">
 </p>
 
-## <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/seal-core.svg"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/seal-core.gif" width="56" height="56" align="middle" alt=""></picture> Distinctive capabilities
+## <img src="https://raw.githubusercontent.com/yan-systems/yan/main/assets/readme/seal-core.svg" width="40" height="40" align="middle" alt=""> Long-running collaboration
 
-<table>
-<tr>
-<td width="45%" valign="middle"><h3>Long-running tasks</h3><p>Intent structures goals, dependencies and acceptance evidence; subagents work in parallel, and waits wake the agent on time or events. Execution, waiting, resumption and verification extend complex work beyond a single reply.</p><a href="https://github.com/Master-Norna/yan/blob/main/docs/en/work.md">Learn more</a></td>
-<td width="55%" valign="middle"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/01-long-task-en.svg" alt="Long-running tasks" width="100%"></td>
-</tr>
-<tr>
-<td width="55%" valign="middle"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/02-browser-en.svg" alt="Browser automation" width="100%"></td>
-<td width="45%" valign="middle"><h3>Browser automation</h3><p>The browser panel exposes the agent's browser to the user. Search, interaction and automation share a workspace where users can take over and annotate or quote the page directly.</p><a href="https://github.com/Master-Norna/yan/blob/main/docs/en/stage.md">Learn more</a></td>
-</tr>
-<tr>
-<td width="45%" valign="middle"><h3>Multimodal agent</h3><p>Conversations embed interactive charts and visualizations, with files as deliverables. The local execution environment and appropriate tools can produce images, audio, video and other digital media.</p><a href="https://github.com/Master-Norna/yan/blob/main/docs/en/chat.md">Learn more</a></td>
-<td width="55%" valign="middle"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/03-multimodal-en.svg" alt="Multimodal agent" width="100%"></td>
-</tr>
-<tr>
-<td width="55%" valign="middle"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/04-personalized-en.svg" alt="Personalized agent" width="100%"></td>
-<td width="45%" valign="middle"><h3>Personalized agent</h3><p>Memory preserves long-term context, MCP connects external services, and Skills capture reusable methods. Combine models, tools and permissions in presets to tailor an agent to a domain or task.</p><a href="https://github.com/Master-Norna/yan/blob/main/docs/en/memory.md">Learn more</a></td>
-</tr>
-</table>
+### [Task graphs and verification](https://github.com/yan-systems/yan/blob/main/docs/en/features.md#task-graphs-and-verification)
 
-## <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/seal-yan.svg"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/seal-yan.gif" width="56" height="56" align="middle" alt=""></picture> Product capabilities
+Each entry in a task graph is a **claim** with criteria for accepting it. Entries can also specify prerequisites and supporting evidence. The progress view and the model's working context draw on the same record.
 
-| Conversation & creation | Search & research |
-| --- | --- |
-| Multi-turn chat, branches and versions, side threads, mid-reply follow-ups, attachments and interactive charts. | Web search, page reading, browser actions and annotated references. |
-| **Code & files** | **Documents & delivery** |
-| Read and edit files, search directories, run commands, inspect and roll back changes. | Manage files and preview documents, spreadsheets, slides and PDFs. |
-| **Memory & personalization** | **Models & tools** |
-| Cross-chat and folder memory, presets and conversation groups. | Choose your models; connect MCP, Skills and local tools. |
+While a task is active, Yan checks the files, folders, command output and test results registered as evidence. If the evidence changes, Yan flags the claim for review and traces the effect on other claims that depend on it.
 
-## <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/seal-safety.svg"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/seal-safety.gif" width="56" height="56" align="middle" alt=""></picture> Safety & control
+### [Parallel work and asynchronous coordination](https://github.com/yan-systems/yan/blob/main/docs/en/features.md#parallel-work-and-asynchronous-coordination)
 
-Choose ask-first, review-first or direct execution to suit the situation. Permissions, sandbox rules, independent review and task guards provide separate control layers.
+Yan can delegate work to several subagents. Each has its own context and activity log, but all share a working folder and follow the same project rules. The main model can revise an assignment in progress or send follow-up work to the original subagent.
 
-- **Rules & sandbox** — Restrict commands and file operations according to the permission level; block or ask about risky actions.
-- **Independent review** — A separately configured model can assess ambiguous actions against the user's original request.
-- **Task guards (Hook)** — Match specific commands, files, URLs or tools before side effects, with testing, blocking or approval.
-- **Audit & rollback** — Inspect actions and file differences; roll back file changes made in a reply.
+Waiting requires no ongoing model calls. A timer, a completed command or a subagent's report can trigger a new response. A subagent can also wait for its own background job, check the results and report back.
 
-Actual protections depend on the selected permission level and configuration. [Permissions and sandbox](https://github.com/Master-Norna/yan/blob/main/docs/en/sandbox.md).
+### [Permissions and recovery](https://github.com/yan-systems/yan/blob/main/docs/en/features.md#permissions-and-recovery)
 
-## <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/seal-design.svg"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/seal-design.gif" width="56" height="56" align="middle" alt=""></picture> Paper and ink
+**Permissions and review.** Each conversation has a choice of **Ask first**, **Auto-review** and **Full auto**. With independent review enabled in Auto-review, a separate model assesses flagged actions against the user's instructions, project goals and constraints. It receives neither the main model's explanation nor tool output.
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/ink-appearance.svg" alt="" width="52" height="52">　<img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/ink-presets.svg" alt="" width="52" height="52">　<img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/ink-scroll.svg" alt="" width="52" height="52">　<img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/ink-theme.svg" alt="" width="52" height="52">
-</div>
+**Project rules.** For example, a project can require tests to pass and the user to approve a release before publication. These rules apply to the main model and its subagents alike.
 
-Paper-and-ink design connects brush icons, seal-like feedback, the ink calendar and daylight transitions into one visual language. Usage is ink running down; a year of usage is a page of ink dots, darker where usage is higher.
+**Checkpoints.** In Agent mode, Yan records the working folder before the first potentially modifying operation in each response. Users can inspect the differences, confirm which files would change and restore the checkpoint without Git.
 
-## <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/seal-ecosystem.svg"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/seal-ecosystem.gif" width="56" height="56" align="middle" alt=""></picture> Model choice & open ecosystem
+## <img src="https://raw.githubusercontent.com/yan-systems/yan/main/assets/readme/seal-yan.svg" width="40" height="40" align="middle" alt=""> Conversations and creative work
 
-Choose your own model APIs and specialized models for tasks such as review. Extend capabilities through MCP and Skills. Conversations and configuration are stored locally; content sent to a model or external tool is processed by that service. Supported interfaces include SiliconFlow, OpenAI-compatible APIs, Anthropic and ChatGPT subscription.
+### [Nonlinear conversations](https://github.com/yan-systems/yan/blob/main/docs/en/features.md#nonlinear-conversations)
+
+A **side thread** inherits the context at the selected passage. Questions and fact-checks stay with that passage, outside the main conversation. A **follow-up** goes into the response in progress and can redirect the work.
+
+Editing a question or regenerating an answer preserves the original exchange and everything that followed as a separate version. In long conversations, the model can continue from a summary while the full text remains available to the reader.
+
+### [Shared workspace](https://github.com/yan-systems/yan/blob/main/docs/en/features.md#shared-workspace)
+
+The **Browser** panel shows the page Yan is operating beside the conversation. Users can take control, mark a region or quote a passage with its source.
+
+The **Workspace** supports file previews, editing and side-by-side comparisons. Switching chats in the same folder preserves the file tree, open tabs and terminal. The changes view follows the selected chat.
+
+### [Interactive work and export](https://github.com/yan-systems/yan/blob/main/docs/en/features.md#interactive-work-and-export)
+
+Charts and interactive pages can run inside a response. For self-contained work, Yan packages the source and any built-in chart libraries it uses into a standalone HTML file. Recipients can use it offline in a browser without installing Yan.
+
+A conversation can also be exported as editable Markdown with the source code and links to the accompanying HTML files.
+
+## [Custom agents](https://github.com/yan-systems/yan/blob/main/docs/en/features.md#custom-agents)
+
+A preset defines instructions, a model, command permissions, built-in tools and external services. A chat group can have a default preset and working folder so new conversations in the group start with the same setup.
+
+Personal memory carries preferences across conversations. Folder memory keeps project conventions, such as agreed translations or testing procedures, with the project. Yan can search earlier conversations and retrieve the original exchange behind a decision.
+
+## <img src="https://raw.githubusercontent.com/yan-systems/yan/main/assets/readme/seal-design.svg" width="40" height="40" align="middle" alt=""> Paper and ink
+
+The text occupies the main column, with side threads beside their passages and finished files at the end of the response. Searches, delegated work and file changes appear in an activity log that collapses to a single line after the response.
+
+The paper tint varies subtly with the seasons. The usage calendar marks each day with a dot of ink, darker on days of heavier use.
+
+## <img src="https://raw.githubusercontent.com/yan-systems/yan/main/assets/readme/seal-start.svg" width="40" height="40" align="middle" alt=""> Getting started
+
+[Download the latest portable package](https://github.com/yan-systems/yan/releases/latest) and extract it. Both packages include Node.js.
+
+| Platform | Package | Launch |
+| --- | --- | --- |
+| Windows x64 | `yan-<version>-win-x64.zip` | Double-click `言.exe` |
+| macOS (Apple silicon) | `yan-<version>-mac-arm64.zip` | Double-click `start.command` |
+
+**From source.** With Node.js 22.2 or later, run `npm start` in the project folder. No `npm install` is required. Alternatively, double-click `start.cmd` (Windows) or `start.command` (macOS). See [Getting started](https://github.com/yan-systems/yan/blob/main/docs/en/start.md) for first-launch prompts and other ways to run Yan.
+
+**Models and extensions.** Open `http://127.0.0.1:8787`, switch to English under **Settings → General → Language** and [connect a model](https://github.com/yan-systems/yan/blob/main/docs/en/models.md#connecting-models) under **Settings → Model**. Yan supports SiliconFlow, OpenAI-compatible APIs, Anthropic and ChatGPT subscriptions. Optional extensions include [MCP services](https://github.com/yan-systems/yan/blob/main/docs/en/mcp.md) and [skills](https://github.com/yan-systems/yan/blob/main/docs/en/skills.md).
+
+**[Local tools](https://github.com/yan-systems/yan/blob/main/docs/en/env.md).** On Windows, Yan can download tools for data analysis, office documents, images, audio, video and software development as needed. On macOS, Yan uses tools already installed on the computer.
+
+**[Storage and migration](https://github.com/yan-systems/yan/blob/main/docs/en/storage.md).** Conversations, attachments, Files and settings share a local storage folder. The folder can be moved or reused across upgrades and browsers. Content sent to a model or external tool is processed by the respective service.
 
 ### Partner
 
-<a href="https://siliconflow.cn" title="SiliconFlow"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/powered-by-siliconflow-dark.png"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/powered-by-siliconflow-light.png" alt="Powered by SiliconFlow" height="44"></picture></a>
+<a href="https://siliconflow.cn" title="SiliconFlow"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yan-systems/yan/main/assets/powered-by-siliconflow-dark.png"><img src="https://raw.githubusercontent.com/yan-systems/yan/main/assets/powered-by-siliconflow-light.png" alt="Powered by SiliconFlow" height="44"></picture></a>
 
-Yan partners with [SiliconFlow](https://siliconflow.cn). In **Settings → Model**, choose **SiliconFlow** as the API and paste your own API key. SiliconFlow's official guide [Using SiliconFlow in Yan](https://docs.siliconflow.cn/docs/usercases/use-siliconcloud-in-yan) (in Chinese) has step-by-step screenshots.
+Yan partners with [SiliconFlow](https://siliconflow.cn). See SiliconFlow's official [setup guide for Yan](https://docs.siliconflow.cn/docs/usercases/use-siliconcloud-in-yan) (in Chinese).
 
-## <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/seal-start.svg"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/seal-start.gif" width="56" height="56" align="middle" alt=""></picture> Get started
+## Research and practice
 
-**Windows**: download `yan-<version>-win-x64.zip` from [Releases](https://github.com/Master-Norna/yan/releases/latest), unzip it and double-click `言.exe`. `言.exe` is unsigned, so the first time Windows may say "Windows protected your PC"; click **More info → Run anyway**.
+Yan is also a personal research project on long-running collaboration and recursive self-improvement (RSI). It examines how task duration and changing prerequisites affect model behavior, and whether task graphs and evidence checks can reduce omissions and rework.
 
-**macOS (Apple silicon)**: download `yan-<version>-mac-arm64.zip` from [Releases](https://github.com/Master-Norna/yan/releases/latest), unzip it and double-click `start.command` inside the `言` folder. Node is bundled. If macOS blocks the first launch, see [Getting started](https://github.com/Master-Norna/yan/blob/main/docs/en/start.md#macos-portable-package).
+Yan assists with its own development and code reviews, as well as maintenance work on other open-source projects.
 
-**From source**: install Node.js 22.2 or later, then double-click `start.cmd` (`start.command` on macOS), or run:
-
-```powershell
-npm start
-```
-
-Your browser opens `http://127.0.0.1:8787`. Add a model in **Settings → Model** and start writing; switch the interface to English in **Settings → General → Language**. The window opened by `start.cmd` is the local bridge and must stay open while you use Yan. For use inside VS Code, environment variables and macOS differences, see [Getting started](https://github.com/Master-Norna/yan/blob/main/docs/en/start.md).
-
-## Docs
-
-In-app usage is under **Settings → Docs**; details and how things work are in the [docs](https://github.com/Master-Norna/yan/blob/main/docs/en/README.md).
+[Research design and evaluation](https://github.com/yan-systems/yan/blob/main/docs/en/research.md) · [Upstream contributions](https://github.com/yan-systems/yan/blob/readme-contributions/assets/readme/contributions.md)
 
 ## Contributing
 
-Issues and PRs are welcome. Before you start, please read [Contributing to Yan](https://github.com/Master-Norna/yan/blob/main/CONTRIBUTING.en.md): workflow, running locally, and the project's trade-offs.
+[Issues](https://github.com/yan-systems/yan/issues) and pull requests are welcome. See [Contributing](https://github.com/yan-systems/yan/blob/main/CONTRIBUTING.en.md) for development setup, design decisions and workflow.
 
-## License and credits
+## License and acknowledgments
 
-Released under Apache-2.0; see `LICENSE`. Open-source libraries shipped with the project: marked (MIT), DOMPurify (Apache-2.0), highlight.js (BSD-3-Clause), KaTeX (MIT), Mermaid (MIT), Apache ECharts (Apache-2.0), PDF.js (Apache-2.0). Full license texts are in `vendor/`.
-
-## <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/seal-contributions.svg"><img src="https://raw.githubusercontent.com/Master-Norna/yan/main/assets/readme/seal-contributions.gif" width="56" height="56" align="middle" alt=""></picture> Open-source contributions
-
-Yan grows through real open-source collaboration. The following are contributions Yan has participated in.
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Master-Norna/yan/readme-contributions/assets/readme/contributions.svg" alt="Open-source contributions" width="100%">
-</p>
+Yan is released under the [Apache License 2.0](https://github.com/yan-systems/yan/blob/main/LICENSE). It ships with marked, DOMPurify, highlight.js, KaTeX, Mermaid, Apache ECharts and PDF.js. See [vendor](https://github.com/yan-systems/yan/blob/main/vendor/README.md) for their licenses.
